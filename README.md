@@ -28,6 +28,7 @@ v1.6（个人使用测试版，2026-12-20）。使用 FxTwitter 第三方公开�
 - `archive/`：v1.0–v1.5 历史安装包和未签名工作流，仅供回退。
 - `releases/`：v1.6 已验证的签名包与校验和。
 - `docs/TESTING.md`：实机验收及回归测试要求。
+- [离线核对图文导出](docs/OFFLINE_EXPORT.md)，支持单文件、旧版分离附件和合成回归测试。
 
 在 Mac 上运行（需要 Python 3，签名需 Apple 快捷指令）：
 
